@@ -1,0 +1,12 @@
+/build/
+cmake-build-*/
+
+*.exe
+*.out
+*.obj
+*.o
+
+*.log
+
+.DS_Store
+Thumbs.db
